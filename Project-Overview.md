@@ -26,7 +26,7 @@ Les utilisateurs qui désirent héberger l'application.
 ### Fonctionnelles
 - Base de données : utilisateur, exercices, liste d'exercices crée par utilisateur, entrainement.
 - API Rest
-- Création d'entrainement
+- Création d'une scéance d'entrainement
 - Recherches d'exercices
 - Suivi de progression
 - Validation Administrative
