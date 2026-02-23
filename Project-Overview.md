@@ -24,7 +24,7 @@ Les utilisateurs qui désirent héberger l'application.
 ## Les exigences fonctionnelles et non fonctionnelles
 
 ### Fonctionnelles
-- Base de données : utilisateur, exercices, d'exercices utilisateur, entrainement.
+- Base de données : utilisateur, exercices, liste d'exercices crée par utilisateur, entrainement.
 - API Rest
 - Création d'entrainement
 - Recherches d'exercices
