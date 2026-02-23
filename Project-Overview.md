@@ -1,5 +1,3 @@
-Welcome to the Projet_workout wiki!
-
 
 (Needs Translation to English)
 ## Une description claire de l’application
@@ -47,34 +45,34 @@ Les utilisateurs qui désirent héberger l'application.
 <img width="526" height="788" alt="livrable_use_case drawio" src="https://github.com/user-attachments/assets/9eaeb3dd-3473-4b00-815a-f287c2709ef4" />
 
 
-### Specifications des cas d'utilisations:
+### Spécifications des cas d'utilisation:
 #### Chercher un exercise:
-| Description  |  Chercher la base de donnee publique  pour un exercise |
+| Description  |  Chercher la base de données publique  pour un exercice |
 |---|---|
 |  Acteurs |  Utilisateur |
 
 #### Ajouter un exercise:
-| Description  | Ajouter un exercise dans la base de donne publique |
+| Description  | Ajouter un exercice dans la base de données publique |
 |---|---|
 |  Acteurs | Utilisateur |
 
 #### Ajouter un progres Utilisateur a un exercise:
-| Description  | Ajouter un Progres Utilisateur relie a l'utilisateur, specifie le poids, la dure et ect |
+| Description  | Ajouter un Progrès utilisateur relié à l'utilisateur, spécifie le poids, la dure et, etc. |
 |---|---|
 |  Acteurs | Utilisateur |
 #### Modifier un progres Utilisateur a un exercise:
-| Description  | Modifie un Progres Utilisateur relie a l'utilisateur, specifie le poids, la dure et ect |
+| Description  | Modifie un Progres Utilisateur relié à l'utilisateur, spécifie le poids, la dure et, etc. |
 |---|---|
 |  Acteurs | Utilisateur |
 
 
 #### Creer un entrainement:
-| Description  | Cree un entrainement relie a un utilisateur |
+| Description  | Créer un entrainement relié à un utilisateur |
 |---|---|
 |  Acteurs | Utilisateur |
 
 #### Modifier un entrainement:
-| Description  | Modifie un entrainement relie a un utilisateur |
+| Description  | Modifie un entrainement relié à un utilisateur |
 |---|---|
 |  Acteurs | Utilisateur |
 
