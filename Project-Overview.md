@@ -46,6 +46,39 @@ Les utilisateurs qui désirent héberger l'application.
 
 <img width="526" height="788" alt="livrable_use_case drawio" src="https://github.com/user-attachments/assets/9eaeb3dd-3473-4b00-815a-f287c2709ef4" />
 
+
+### Specifications des cas d'utilisations:
+#### Chercher un exercise:
+| Description  |  Chercher la base de donnee publique  pour un exercise |
+|---|---|
+|  Acteurs |  Utilisateur |
+
+#### Ajouter un exercise:
+| Description  | Ajouter un exercise dans la base de donne publique |
+|---|---|
+|  Acteurs | Utilisateur |
+
+#### Ajouter un progres Utilisateur a un exercise:
+| Description  | Ajouter un Progres Utilisateur relie a l'utilisateur, specifie le poids, la dure et ect |
+|---|---|
+|  Acteurs | Utilisateur |
+#### Modifier un progres Utilisateur a un exercise:
+| Description  | Modifie un Progres Utilisateur relie a l'utilisateur, specifie le poids, la dure et ect |
+|---|---|
+|  Acteurs | Utilisateur |
+
+
+#### Creer un entrainement:
+| Description  | Cree un entrainement relie a un utilisateur |
+|---|---|
+|  Acteurs | Utilisateur |
+
+#### Modifier un entrainement:
+| Description  | Modifie un entrainement relie a un utilisateur |
+|---|---|
+|  Acteurs | Utilisateur |
+
+
 ## La planification à travers la méthodologie de développement ;
 La planification sera chaque semaine durant la période de cours. S'assurant que les objectifs seront atteints. Aussi, la méthodologie de développement sera itérative, permettant de réorganiser le projet dans le cas où il y a des problèmes.
 Le projet sera séparé en trois Trieste:
