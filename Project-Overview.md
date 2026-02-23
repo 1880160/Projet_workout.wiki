@@ -1,7 +1,7 @@
 
 (Needs Translation to English)
 ## Une description claire de l’application
-Le logiciel permet de créer un serveur qui gère les données des utilisateurs pour une application d’entrainement. Permettant de synchroniser les entrainements à travers plusieurs interfaces utilisateur disponibles sur plusieurs plateformes. Cette application permettra aux utilisateurs de facilement organiser leurs entrainements, progrès et exercices.
+Le logiciel permet de créer un serveur qui gère les données des utilisateurs pour une application d’entrainement. Permettant de synchroniser les entrainements à travers plusieurs interfaces utilisateur disponibles sur plusieurs plateformes. Cette application permettra aux utilisateurs de facilement suivrent leur progression, de savoir quel exercice à faire selon leur besoin et comment bien l'exécuter et de s'inspirer.
 
 ## La problématique et les objectifs (cadre)
 Cette application résout la problématique de synchronisation des entrainements à travers plusieurs plates-formes dans une interface utilisateur ciblée pour l'entrainement. 
