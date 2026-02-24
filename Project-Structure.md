@@ -1,4 +1,4 @@
 
 ### Backend System Structure
 
-![alt text](Diagrams/ImageRenditions/SystemDiagram.svg)
+![alt text](Diagrams/ImageRenditions/SystemDiagram.svg)a
